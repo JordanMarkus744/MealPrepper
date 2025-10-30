@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshPrep - Premium Meal Preparation Service</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="nav-logo">
+                    <h2>FreshPrep</h2>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#menu" class="nav-link">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <div class="auth-buttons">
+                    <a class="login-btn" onclick="openLoginPopup()">Login</a>
+                    <a class="signup-btn">Sign Up</a>
+                </div>
+            </div>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Login Popup -->
+    <div class="overlay" id="login-popup">
+    <div class="popup">
+      <h2>Login</h2>
+      <form>
+        <input type="text" placeholder="Username" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">Log In</button>
+      </form>
+      <button class="close-btn" onclick="closeLoginPopup()">Cancel</button>
+    </div>
+  </div>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Create Your Own Container</h2>
+            <p class="section-subtitle">Fresh ingredients, bold flavors, perfectly balanced nutrition</p>
+            
+            <div class="menu-grid">
+                <div class="meal-card">
+                    <div class="meal-image">
+                        <span class="meal-emoji">+</span>
+                    </div>
+                    <div class="meal-content">
+                        <h3 class="meal-name">Build Your Own Container</h3>
+                        <p class="meal-description">Choose any ingredients you want from our selection and order the amount you need</p>
+                        <div class="meal-price">Varies</div>
+                    </div>
+                </div>
+                <div class="meal-card">
+                    <div class="meal-image">
+                        <span class="meal-emoji">🍗</span>
+                    </div>
+                    <div class="meal-content">
+                        <h3 class="meal-name">Grilled Chicken Power Bowl</h3>
+                        <p class="meal-description">Seasoned grilled chicken with quinoa, roasted vegetables, and tahini dressing</p>
+                        <div class="meal-price">$12.99</div>
+                    </div>
+                </div>
+
+                <div class="meal-card">
+                    <div class="meal-image">
+                        <span class="meal-emoji">🐟</span>
+                    </div>
+                    <div class="meal-content">
+                        <h3 class="meal-name">Mediterranean Salmon</h3>
+                        <p class="meal-description">Herb-crusted salmon with lemon rice, grilled zucchini, and Greek yogurt sauce</p>
+                        <div class="meal-price">$15.99</div>
+                    </div>
+                </div>
+
+                <div class="meal-card">
+                    <div class="meal-image">
+                        <span class="meal-emoji">🥩</span>
+                    </div>
+                    <div class="meal-content">
+                        <h3 class="meal-name">Lean Beef Stir Fry</h3>
+                        <p class="meal-description">Tender beef strips with mixed vegetables, brown rice, and ginger soy glaze</p>
+                        <div class="meal-price">$13.99</div>
+                    </div>
+                </div>
+
+                <div class="meal-card">
+                    <div class="meal-image">
+                        <span class="meal-emoji">🥬</span>
+                    </div>
+                    <div class="meal-content">
+                        <h3 class="meal-name">Vegan Buddha Bowl</h3>
+                        <p class="meal-description">Chickpeas, roasted sweet potato, kale, avocado, and creamy cashew dressing</p>
+                        <div class="meal-price">$11.99</div>
+                    </div>
+                </div>
+
+                <div class="meal-card">
+                    <div class="meal-image">
+                        <span class="meal-emoji">🍝</span>
+                    </div>
+                    <div class="meal-content">
+                        <h3 class="meal-name">Turkey Meatball Pasta</h3>
+                        <p class="meal-description">Whole wheat pasta with lean turkey meatballs in rich tomato basil sauce</p>
+                        <div class="meal-price">$14.99</div>
+                    </div>
+                </div>
+
+                <div class="meal-card">
+                    <div class="meal-image">
+                        <span class="meal-emoji">🍤</span>
+                    </div>
+                    <div class="meal-content">
+                        <h3 class="meal-name">Coconut Curry Shrimp</h3>
+                        <p class="meal-description">Jumbo shrimp in coconut curry sauce with jasmine rice and steamed broccoli</p>
+                        <div class="meal-price">$16.99</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="about" class="benefits">
+        <div class="container">
+            <h2 class="section-title">Why Choose Meal Prepping?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Save Time</h3>
+                    <p>No more grocery shopping, meal planning, or hours in the kitchen. Get your week's meals delivered ready to enjoy.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💚</div>
+                    <h3>Eat Healthier</h3>
+                    <p>Nutritionally balanced meals prepared by professional chefs using fresh, high-quality ingredients.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Affordable</h3>
+                    <p>Cost-effective compared to restaurant dining and reduces food waste with perfectly portioned meals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Ready to start your healthy eating journey? Contact us today!</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4>Phone</h4>
+                        <p>(555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Email</h4>
+                        <p>hello@freshprep.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Delivery Areas</h4>
+                        <p>Nashville, Franklin, Brentwood, and surrounding areas</p>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                        <span class="error-message" id="name-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <span class="error-message" id="message-error"></span>
+                    </div>
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 FreshPrep. All rights reserved. | Delivering fresh, healthy meals across Tennessee.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
